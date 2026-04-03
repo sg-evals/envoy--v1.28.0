@@ -113,7 +113,7 @@ jobs:
         app_id: ${{ secrets.app_id }}
         key: ${{ secrets.app_key }}
 
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
       name: Checkout Envoy repository
       with:
         fetch-depth: ${{ ! inputs.trusted && inputs.repo_fetch_depth || 0 }}

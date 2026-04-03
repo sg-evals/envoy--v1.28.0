@@ -30,9 +30,9 @@ jobs:
     timeout-minutes: 20
     steps:
     # Checkout the Envoy repo
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     # Checkout the envoy-mobile/envoy-mobile.github.io repo
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
       with:
         repository: envoy-mobile/envoy-mobile.github.io
         path: mobile-docs
