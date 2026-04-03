@@ -30,7 +30,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 120
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
@@ -58,7 +58,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 50
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
@@ -107,7 +107,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 50
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
@@ -156,7 +156,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 50
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
@@ -209,7 +209,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 50
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
@@ -274,7 +274,7 @@ jobs:
     runs-on: macos-12
     timeout-minutes: 50
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - run: |
         cd mobile
         ./ci/mac_ci_setup.sh
