@@ -1,4 +1,4 @@
-FROM node:20.8-bullseye-slim@sha256:d9730e4dd0f0ca135d2407592646252880089cd9ea2405f54da9c076e3fd8ce7 as node-base
+FROM node:26.0-bullseye-slim@sha256:451a90b207e331d76b4431f445692ceec16725815a75392d3a51ba30e92726c2 as node-base
 
 
 FROM node-base as node-http-auth
